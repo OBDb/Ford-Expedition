@@ -7,5 +7,5 @@ test_cases:
     EXPEDITION_BATT_AGE: 1021
   response: 72E0562402703FD
 - expected_values:
-    EXPEDITION_BATT_AGE: 1039
-  response: 72E05624027040F
+    EXPEDITION_BATT_AGE: 1290
+  response: 72E05624027050A

@@ -16,5 +16,8 @@ test_cases:
     EXPEDITION_PCM_CYL_5_KNK_COMB_PERF_CNT: 4
   response: 7E8046205B004
 - expected_values:
+    EXPEDITION_PCM_CYL_5_KNK_COMB_PERF_CNT: 7
+  response: 7E8046205B007
+- expected_values:
     EXPEDITION_PCM_CYL_5_KNK_COMB_PERF_CNT: 30
   response: 7E8046205B01E
