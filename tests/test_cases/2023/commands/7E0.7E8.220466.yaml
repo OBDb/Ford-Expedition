@@ -7,8 +7,8 @@ test_cases:
     EXPEDITION_TIP_DES_ABS: 14.44439
   response: 7E80562046632FF
 - expected_values:
-    EXPEDITION_TIP_DES_ABS: 14.72875
-  response: '7E8056204663400'
+    EXPEDITION_TIP_DES_ABS: 14.4455
+  response: '7E8056204663300'
 - expected_values:
     EXPEDITION_TIP_DES_ABS: 14.8073
   response: |-

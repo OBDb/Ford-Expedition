@@ -4,11 +4,11 @@ test_cases:
     EXPEDITION_MAP_V: 0.30566
   response: '7E8056203010139'
 - expected_values:
+    EXPEDITION_MAP_V: 0.5
+  response: '7E8056203010200'
+- expected_values:
     EXPEDITION_MAP_V: 0.74902
   response: 7E80562030102FF
-- expected_values:
-    EXPEDITION_MAP_V: 0.75
-  response: '7E8056203010300'
 - expected_values:
     EXPEDITION_MAP_V: 2.68555
   response: 7E8056203010ABE
