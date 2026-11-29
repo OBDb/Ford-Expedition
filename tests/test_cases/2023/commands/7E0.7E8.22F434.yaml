@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    EXPEDITION_AIR_FUEL_RAT: 0
+  response: 7E80762F43400008000
+- expected_values:
+    EXPEDITION_AIR_FUEL_RAT: 14.33561
+  response: 7E80762F4347D567FEF
+- expected_values:
+    EXPEDITION_AIR_FUEL_RAT: 14.40933
+  response: 7E80762F4347DFB7FEC
+- expected_values:
+    EXPEDITION_AIR_FUEL_RAT: 14.61396
+  response: 7E80762F4347FC57FFD
+- expected_values:
+    EXPEDITION_AIR_FUEL_RAT: 25.0089
+  response: 7E80762F434DAA78267
