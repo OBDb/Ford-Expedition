@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220370
+test_cases:
+- expected_values:
+    EXPEDITION_MAP_HIRES: 21
+  response: '7E8056203700054'
+- expected_values:
+    EXPEDITION_MAP_HIRES: 55.5
+  response: 7E80562037000DE
+- expected_values:
+    EXPEDITION_MAP_HIRES: 68
+  response: '7E8056203700110'

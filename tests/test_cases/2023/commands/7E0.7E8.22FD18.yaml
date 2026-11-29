@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22FD18
+test_cases:
+- expected_values:
+    EXPEDITION_AC_P_7E0: 0
+  response: 7E80762FD1800003299
+- expected_values:
+    EXPEDITION_AC_P_7E0: 0
+  response: 7E80762FD1800003311
+- expected_values:
+    EXPEDITION_AC_P_7E0: 0
+  response: 7E80762FD180000334D

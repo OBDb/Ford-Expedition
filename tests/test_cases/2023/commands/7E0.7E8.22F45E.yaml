@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22F45E
+test_cases:
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 0
+  response: 7E80562F45E0000
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 1.75
+  response: 7E80562F45E0023
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 1.8
+  response: 7E80562F45E0024
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 2.1
+  response: 7E80562F45E002A
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 4.3
+  response: 7E80562F45E0056
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 4.6
+  response: 7E80562F45E005C
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 4.85
+  response: 7E80562F45E0061
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 5.8
+  response: 7E80562F45E0074
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 13.2
+  response: 7E80562F45E0108
+- expected_values:
+    EXPEDITION_ENG_FUEL_RATE: 14
+  response: 7E80562F45E0118
