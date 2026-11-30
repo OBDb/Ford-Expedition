@@ -1,11 +1,11 @@
 command_id: 760.768.223302
 test_cases:
 - expected_values:
-    EXPEDITION_BCM_STEER_ANG_ACT: -237.8
-  response: 76805623302152E
+    EXPEDITION_BCM_STEER_ANG_ACT: -330.2
+  response: '768056233021192'
 - expected_values:
-    EXPEDITION_BCM_STEER_ANG_ACT: -34.5
-  response: 768056233021D1F
+    EXPEDITION_BCM_STEER_ANG_ACT: -37.6
+  response: 768056233021D00
 - expected_values:
     EXPEDITION_BCM_STEER_ANG_ACT: 5773
   response: 76805623302FFFF

@@ -4,6 +4,9 @@ test_cases:
     EXPEDITION_CMD_GEN_V: 10.5935
   response: 7E80562030454CC
 - expected_values:
+    EXPEDITION_CMD_GEN_V: 14.50629
+  response: 7E805620304741E
+- expected_values:
     EXPEDITION_CMD_GEN_V: 14.7825
   response: '7E8056203047654'
 - expected_values:

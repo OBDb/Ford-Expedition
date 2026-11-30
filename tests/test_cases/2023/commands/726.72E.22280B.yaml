@@ -11,15 +11,15 @@ test_cases:
     72E100C62280B891056
     72E218602943B468ACC
 - expected_values:
-    EXPEDITION_TYRE_T: 20
-  response: |-
-    72E100C62280B891056
-    72E218602993C468CCC
-- expected_values:
     EXPEDITION_TYRE_T: 21
   response: |-
     72E100C62280B891056
     72E2186029E3D468ECC
+- expected_values:
+    EXPEDITION_TYRE_T: 24
+  response: |-
+    72E100C62280B891056
+    72E218602A3404692CC
 - expected_values:
     EXPEDITION_TYRE_T: 19
   response: |-
@@ -31,15 +31,25 @@ test_cases:
     72E100C62280B891057
     72E2116028F3D461CCC
 - expected_values:
+    EXPEDITION_TYRE_T: 25
+  response: |-
+    72E100C62280B891087
+    72E219002B24146D1CC
+- expected_values:
+    EXPEDITION_TYRE_T: null
+  response: |-
+    72E100C62280B891087
+    72E219002B2FF4B87CC
+- expected_values:
     EXPEDITION_TYRE_T: 16
   response: |-
     72E100C62280B891099
     72E21800294380583CC
 - expected_values:
-    EXPEDITION_TYRE_T: 20
+    EXPEDITION_TYRE_T: 33
   response: |-
     72E100C62280B891099
-    72E218002A33C46CBCC
+    72E218002B7494BE1CC
 - expected_values:
     EXPEDITION_TYRE_T: 31
   response: |-

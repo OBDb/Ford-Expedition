@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     EXPEDITION_PF_DIFF_P_FEEDBACK_V: 1.54854
   response: 7E8056203E30631
+- expected_values:
+    EXPEDITION_PF_DIFF_P_FEEDBACK_V: 1.59251
+  response: 7E8056203E3065E
+- expected_values:
+    EXPEDITION_PF_DIFF_P_FEEDBACK_V: 1.60228
+  response: 7E8056203E30668
