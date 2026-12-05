@@ -4,8 +4,8 @@ test_cases:
     EXPEDITION_RPM: 0
   response: 7E80562F40C0000
 - expected_values:
-    EXPEDITION_RPM: 1151
-  response: 7E80562F40C11FC
+    EXPEDITION_RPM: 639.25
+  response: 7E80562F40C09FD
 - expected_values:
     EXPEDITION_RPM: 2724.25
   response: 7E80562F40C2A91

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220378
+test_cases:
+- expected_values:
+    EXPEDITION_GEN_CTRL: 20.35074
+  response: 7E8056203781A0C
+- expected_values:
+    EXPEDITION_GEN_CTRL: 35.72671
+  response: 7E8056203782DBA
+- expected_values:
+    EXPEDITION_GEN_CTRL: 49.26844
+  response: 7E8056203783F0F

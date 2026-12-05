@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.220338
 test_cases:
 - expected_values:
+    EXPEDITION_ETC_TRIM_LRN: 0.23438
+  response: '7E8056203380078'
+- expected_values:
     EXPEDITION_ETC_TRIM_LRN: 0.56445
   response: '7E8056203380121'
 - expected_values:

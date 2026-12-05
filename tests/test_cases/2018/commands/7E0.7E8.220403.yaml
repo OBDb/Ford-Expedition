@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220403
 test_cases:
 - expected_values:
-    EXPEDITION_KS1_RAW: 41
-  response: '7E8056204030029'
+    EXPEDITION_KS1_RAW: 31
+  response: 7E805620403001F
 - expected_values:
     EXPEDITION_KS1_RAW: 219
   response: 7E80562040300DB

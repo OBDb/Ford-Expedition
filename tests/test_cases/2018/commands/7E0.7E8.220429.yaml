@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220429
+test_cases:
+- expected_values:
+    EXPEDITION_FUEL_T_7E0: 20.45312
+  response: 7E805620429051D
+- expected_values:
+    EXPEDITION_FUEL_T_7E0: 25.96875
+  response: 7E805620429067E
+- expected_values:
+    EXPEDITION_FUEL_T_7E0: 26.1875
+  response: 7E805620429068C

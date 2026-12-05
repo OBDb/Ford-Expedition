@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     EXPEDITION_HPFP_V: 2.59531
   response: '7E8056203240213'
+- expected_values:
+    EXPEDITION_HPFP_V: 4.45748
+  response: '7E8056203240390'

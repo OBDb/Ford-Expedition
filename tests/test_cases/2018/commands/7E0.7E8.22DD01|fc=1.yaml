@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.22DD01|fc=1
 test_cases:
 - expected_values:
+    EXPEDITION_ODO_7E0: 163936
+  response: 7E80662DD01028060
+- expected_values:
     EXPEDITION_ODO_7E0: 198920
   response: 7E80662DD01030908
-- expected_values:
-    EXPEDITION_ODO_7E0: 200337
-  response: 7E80662DD01030E91
 - expected_values:
     EXPEDITION_ODO_7E0: 200382
   response: 7E80662DD01030EBE
