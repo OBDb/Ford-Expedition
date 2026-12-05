@@ -1,0 +1,47 @@
+command_id: 726.72E.22280B
+test_cases:
+- expected_values:
+    EXPEDITION_TYRE_T: 16
+  response: |-
+    72E100C62280B6BECB9
+    72E21BD03343846FF00
+- expected_values:
+    EXPEDITION_TYRE_T: 97
+  response: |-
+    72E100C62280B6BECC9
+    72E2146030C894BE600
+- expected_values:
+    EXPEDITION_TYRE_T: null
+  response: |-
+    72E100C62280B6BECC9
+    72E21460311FF4B1300
+- expected_values:
+    EXPEDITION_TYRE_T: -31
+  response: |-
+    72E100C62280B6BECF1
+    72E210B0334094B5B00
+- expected_values:
+    EXPEDITION_TYRE_T: 98
+  response: |-
+    72E100C62280B6BECF1
+    72E210B03348A4BDC00
+- expected_values:
+    EXPEDITION_TYRE_T: -27
+  response: |-
+    72E100C62280B6BECF1
+    72E210B03390D4B6000
+- expected_values:
+    EXPEDITION_TYRE_T: 13
+  response: |-
+    72E100C62280B6BECF1
+    72E210B033935468300
+- expected_values:
+    EXPEDITION_TYRE_T: 27
+  response: |-
+    72E100C62280B6BECF1
+    72E210B0339434B9600
+- expected_values:
+    EXPEDITION_TYRE_T: 13
+  response: |-
+    72E100C62280B6BECF1
+    72E210B033E35468400

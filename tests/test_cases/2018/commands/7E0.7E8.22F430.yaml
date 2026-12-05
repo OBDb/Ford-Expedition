@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     EXPEDITION_WARMUP_CLR: 31
   response: 7E80462F4301F
+- expected_values:
+    EXPEDITION_WARMUP_CLR: 255
+  response: 7E80462F430FF

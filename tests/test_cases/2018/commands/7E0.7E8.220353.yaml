@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     EXPEDITION_BARO: 13.95832
   response: '7E8056203530181'
+- expected_values:
+    EXPEDITION_BARO: 14.21211
+  response: '7E8056203530188'

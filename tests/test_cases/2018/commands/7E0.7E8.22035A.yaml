@@ -4,29 +4,8 @@ test_cases:
     EXPEDITION_BARO_V: 3.64614
   response: 7E80562035A02EA
 - expected_values:
-    EXPEDITION_BARO_V: 3.65103
-  response: 7E80562035A02EB
-- expected_values:
-    EXPEDITION_BARO_V: 3.65591
-  response: 7E80562035A02EC
-- expected_values:
-    EXPEDITION_BARO_V: 3.6608
-  response: 7E80562035A02ED
-- expected_values:
-    EXPEDITION_BARO_V: 3.66569
-  response: 7E80562035A02EE
-- expected_values:
-    EXPEDITION_BARO_V: 3.67058
-  response: 7E80562035A02EF
-- expected_values:
-    EXPEDITION_BARO_V: 3.67546
-  response: 7E80562035A02F0
-- expected_values:
-    EXPEDITION_BARO_V: 3.68035
-  response: 7E80562035A02F1
-- expected_values:
-    EXPEDITION_BARO_V: 3.68524
-  response: 7E80562035A02F2
-- expected_values:
     EXPEDITION_BARO_V: 3.69013
   response: 7E80562035A02F3
+- expected_values:
+    EXPEDITION_BARO_V: 3.79765
+  response: 7E80562035A0309

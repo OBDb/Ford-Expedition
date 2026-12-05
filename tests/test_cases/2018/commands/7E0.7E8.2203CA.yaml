@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2203CA
 test_cases:
 - expected_values:
-    EXPEDITION_MCT: 62
-  response: 7E8046203CA3E
+    EXPEDITION_MCT: 59
+  response: 7E8046203CA3B
 - expected_values:
     EXPEDITION_MCT: 96
   response: 7E8046203CA60

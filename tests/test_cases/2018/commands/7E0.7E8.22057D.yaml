@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22057D
 test_cases:
 - expected_values:
+    EXPEDITION_AAT_ALT: 4
+  response: 7E80462057D58
+- expected_values:
     EXPEDITION_AAT_ALT: 6
   response: 7E80462057D5C
 - expected_values:

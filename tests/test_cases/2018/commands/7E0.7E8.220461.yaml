@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220461
 test_cases:
 - expected_values:
-    EXPEDITION_CAT: -23.29688
-  response: 7E805620461042D
+    EXPEDITION_CAT: -27.92188
+  response: '7E8056204610305'
 - expected_values:
     EXPEDITION_CAT: -4
   response: '7E8056204610900'

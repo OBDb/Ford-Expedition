@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.22DD01
+test_cases:
+- expected_values:
+    EXPEDITION_TRANS_ODO: 163936
+  response: 7E90662DD01028060
+- expected_values:
+    EXPEDITION_TRANS_ODO: 163938
+  response: 7E90662DD01028062
+- expected_values:
+    EXPEDITION_TRANS_ODO: 163939
+  response: 7E90662DD01028063
+- expected_values:
+    EXPEDITION_TRANS_ODO: 163940
+  response: 7E90662DD01028064
+- expected_values:
+    EXPEDITION_TRANS_ODO: 163941
+  response: 7E90662DD01028065
