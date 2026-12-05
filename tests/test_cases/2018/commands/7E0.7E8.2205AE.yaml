@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EXPEDITION_PCM_CYL_3_KNK_COMB_PERF_CNT: 12
   response: 7E8046205AE0C
+- expected_values:
+    EXPEDITION_PCM_CYL_3_KNK_COMB_PERF_CNT: 13
+  response: 7E8046205AE0D

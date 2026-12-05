@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22038F
 test_cases:
 - expected_values:
-    EXPEDITION_ECT: 72.42188
-  response: 7E80562038F121B
+    EXPEDITION_ECT: 54.98438
+  response: 7E80562038F0DBF
 - expected_values:
     EXPEDITION_ECT: 104
   response: 7E80562038F1A00

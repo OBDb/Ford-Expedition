@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2203E8
 test_cases:
 - expected_values:
+    EXPEDITION_OAR: 0.52118
+  response: 7E8056203E8215B
+- expected_values:
     EXPEDITION_OAR: -0.3952
   response: 7E8056203E8E6B5
 - expected_values:

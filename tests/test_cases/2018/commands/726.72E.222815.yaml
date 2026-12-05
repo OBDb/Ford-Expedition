@@ -1,8 +1,8 @@
 command_id: 726.72E.222815
 test_cases:
 - expected_values:
-    EXPEDITION_TP_RRO: 43.8
-  response: 72E05622815036C
+    EXPEDITION_TP_RRO: 39.5
+  response: '72E056228150316'
 - expected_values:
     EXPEDITION_TP_RRO: 49.45
   response: 72E0562281503DD

@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22038E
 test_cases:
 - expected_values:
-    EXPEDITION_EVAP_V: 2.132
-  response: 7E80562038E0854
+    EXPEDITION_EVAP_V: 1.706
+  response: 7E80562038E06AA
 - expected_values:
     EXPEDITION_EVAP_V: 2.307
   response: 7E80562038E0903

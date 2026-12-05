@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220304
+test_cases:
+- expected_values:
+    EXPEDITION_CMD_GEN_V: 14.55753
+  response: '7E8056203047487'
+- expected_values:
+    EXPEDITION_CMD_GEN_V: 14.62634
+  response: '7E8056203047514'
+- expected_values:
+    EXPEDITION_CMD_GEN_V: 14.64976
+  response: '7E8056203047544'

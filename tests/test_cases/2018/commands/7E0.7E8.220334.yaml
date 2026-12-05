@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220334
 test_cases:
 - expected_values:
-    EXPEDITION_PCM_CYL_HEAD_T_CORR: 80.70312
-  response: 7E805620334142D
+    EXPEDITION_PCM_CYL_HEAD_T_CORR: 64.89062
+  response: '7E8056203341039'
 - expected_values:
     EXPEDITION_PCM_CYL_HEAD_T_CORR: 107.98438
   response: 7E8056203341AFF
