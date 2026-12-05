@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.220304
 test_cases:
 - expected_values:
+    EXPEDITION_CMD_GEN_V: 14.46188
+  response: 7E80562030473C3
+- expected_values:
     EXPEDITION_CMD_GEN_V: 14.55753
   response: '7E8056203047487'
 - expected_values:

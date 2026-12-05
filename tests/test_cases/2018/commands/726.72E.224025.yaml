@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EXPEDITION_BAT_QUIESCENT: 67
   response: '72E056240250856'
+- expected_values:
+    EXPEDITION_BAT_QUIESCENT: 72
+  response: '72E056240250860'

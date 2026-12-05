@@ -6,6 +6,16 @@ test_cases:
     72E100C62280B6BECB9
     72E21BD03343846FF00
 - expected_values:
+    EXPEDITION_TYRE_T: 82
+  response: |-
+    72E100C62280B6BECB9
+    72E21BD03397A4B4700
+- expected_values:
+    EXPEDITION_TYRE_T: 16
+  response: |-
+    72E100C62280B6BECB9
+    72E21BD033E38460100
+- expected_values:
     EXPEDITION_TYRE_T: 97
   response: |-
     72E100C62280B6BECC9
