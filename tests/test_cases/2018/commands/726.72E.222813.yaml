@@ -1,8 +1,8 @@
 command_id: 726.72E.222813
 test_cases:
 - expected_values:
-    EXPEDITION_TP_FL: 40.05
-  response: '72E056228130321'
+    EXPEDITION_TP_FL: 39.7
+  response: 72E05622813031A
 - expected_values:
     EXPEDITION_TP_FL: 46.2
   response: 72E05622813039C
