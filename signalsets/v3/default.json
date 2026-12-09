@@ -215,23 +215,23 @@
   "signals": [
     {"id": "EXPEDITION_BRK_PDL_PCT", "path": "Brakes", "fmt": { "len": 16, "max": 100, "min": -10, "div": 100, "sign": true, "unit": "percent" }, "name": "Brake pedal position"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2B00"}, "freq": 2, "dbgfilter": { "to": 2021, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B00"}, "freq": 2, "filter": { "to": 2006, "from": 2015 }, "dbgfilter": { "to": 2021, "from": 2026 },
   "signals": [
     {"id": "EXPEDITION_PARK_BRK", "path": "Control", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Parking brake"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2B06"}, "freq": 0.1, "dbgfilter": { "to": 2022, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B06"}, "freq": 0.1, "filter": { "to": 2006, "from": 2015 }, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "EXPEDITION_FR_VSS", "path": "Movement", "fmt": { "len": 8, "max": 200, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2B07"}, "freq": 0.1, "dbgfilter": { "to": 2022, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B07"}, "freq": 0.1, "filter": { "to": 2006, "from": 2015 }, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "EXPEDITION_FL_VSS", "path": "Movement", "fmt": { "len": 8, "max": 200, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2B08"}, "freq": 0.1, "dbgfilter": { "to": 2022, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B08"}, "freq": 0.1, "filter": { "to": 2006, "from": 2015 }, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "EXPEDITION_RR_VSS", "path": "Movement", "fmt": { "len": 8, "max": 200, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2B09"}, "freq": 0.1, "dbgfilter": { "to": 2022, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B09"}, "freq": 0.1, "filter": { "to": 2006, "from": 2015 }, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "EXPEDITION_RL_VSS", "path": "Movement", "fmt": { "len": 8, "max": 200, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
@@ -239,19 +239,19 @@
   "signals": [
     {"id": "EXPEDITION_YAW_RATE_SIG", "path": "Engine", "fmt": { "len": 16, "max": 6553, "min": -6553, "div": 5, "sign": true, "unit": "unknown" }, "name": "Yaw rate signal"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2B0C"}, "freq": 0.25, "dbgfilter": { "to": 2022, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B0C"}, "freq": 0.25, "filter": { "to": 2006, "from": 2015 }, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "EXPEDITION_LAT_ANG", "path": "Movement", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Lateral angle"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2B0D"}, "freq": 0.25, "dbgfilter": { "to": 2022, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B0D"}, "freq": 0.25, "filter": { "to": 2006, "from": 2015 }, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "EXPEDITION_BRK_FL_P", "path": "Control", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Brake hydraulic pressure"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2B11"}, "freq": 0.1, "dbgfilter": { "to": 2022, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B11"}, "freq": 0.1, "filter": { "to": 2006, "from": 2015 }, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "EXPEDITION_LAT_G", "path": "Movement", "fmt": { "len": 16, "max": 1, "min": -1, "div": 50, "sign": true, "unit": "scalar" }, "name": "Lateral acceleration"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "3201"}, "freq": 0.1, "dbgfilter": { "to": 2006, "years": [2008, 2011, 2012, 2013, 2014, 2015], "from": 2018 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "3201"}, "freq": 0.1, "filter": { "to": 2017, "from": 2025 }, "dbgfilter": { "to": 2006, "years": [2008, 2011, 2012, 2013, 2014, 2015] },
   "signals": [
     {"id": "EXPEDITION_STEER_ANG", "path": "Control", "fmt": { "len": 16, "max": 1638, "min": -1638, "div": 20, "add": -1638.4, "unit": "degrees" }, "name": "Steering angle", "description": "Positive is rotated to the left, negative is rotated to the right."}
   ]},
@@ -270,7 +270,7 @@
   "signals": [
     {"id": "EXPEDITION_ABS_LATERAL_ACCEL", "path": "Control", "fmt": { "len": 16, "max": 1310.7, "div": 50, "unit": "gravity" }, "name": "Anti-lock brake lateral acceleration"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "DD01"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "DD01"}, "freq": 5, "filter": { "to": 2006, "from": 2015 }, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "EXPEDITION_ABS_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, brake module", "suggestedMetric": "odometer"}
   ]},
