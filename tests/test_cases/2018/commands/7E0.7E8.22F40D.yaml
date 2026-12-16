@@ -1,6 +1,11 @@
 command_id: 7E0.7E8.22F40D
 test_cases:
 - expected_values:
+    EXPEDITION_VSS: 9
+  response: |-
+    7E8035902FF
+    7E80462F40D09
+- expected_values:
     EXPEDITION_VSS: 0
   response: 7E80462F40D00
 - expected_values:
