@@ -7,8 +7,8 @@ test_cases:
     EXPEDITION_ODO_7E0: 166105
   response: 7E80662DD010288D9
 - expected_values:
-    EXPEDITION_ODO_7E0: 166107
-  response: 7E80662DD010288DB
+    EXPEDITION_ODO_7E0: 166112
+  response: 7E80662DD010288E0
 - expected_values:
     EXPEDITION_ODO_7E0: 198920
   response: 7E80662DD01030908
